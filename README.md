@@ -89,3 +89,9 @@ A personal income and expense tracking system developed using Spring Boot and My
 3. Update the database connection settings in `application.properties`.
 4. Run the application using Maven.
 5. Open the application in your browser.
+   
+## 👩‍💻 Author
+
+**Nishu Gamage**
+
+GitHub: [Nishu-Gamage](https://github.com/Nishu-Gamage)
