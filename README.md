@@ -4,13 +4,13 @@ A personal income and expense tracking system developed using Spring Boot and My
 
 ## 📸 Screenshots
 
-### 1. Portal Page
+### 1. Portal
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/c19b908c-0ec6-4aa0-b126-f49ec15a1100" />
 
-### 2. Login Page
+### 2. Login
 <img width="600" alt="Login Page" src="https://github.com/user-attachments/assets/6b42f8e3-ba91-4d8a-9f0e-2f326151c1ff" />
 
-### 3. Registration Page
+### 3. Registration
 <img width="600" alt="Registration Page" src="https://github.com/user-attachments/assets/52dbe159-470b-43dc-947c-ef50dd3195b3" />
 
 ### 4. Dashboard
